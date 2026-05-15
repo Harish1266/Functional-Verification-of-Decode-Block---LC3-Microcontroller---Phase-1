@@ -1,0 +1,15 @@
+../rtl/LC3_veloce_encrypted/Controller_Pipeline.v
+../rtl/LC3_veloce_encrypted/data_defs.v
+../rtl/LC3_veloce_encrypted/Decode_Pipelined.v
+../rtl/LC3_veloce_encrypted/Execute.v
+../rtl/LC3_veloce_encrypted/Fetch.v
+../rtl/LC3_veloce_encrypted/Mem_Access.v
+../rtl/LC3_veloce_encrypted/TopLevelLC3.v
+../rtl/LC3_veloce_encrypted/WriteBack.v
+../../../verification_ip/interface_packages/decode_in_pkg/decode_in_pkg.sv
+../../../verification_ip/interface_packages/decode_in_pkg/src/decode_in_if.sv
+../../../verification_ip/interface_packages/decode_in_pkg/src/decode_in_driver_bfm.sv
+../../../verification_ip/interface_packages/decode_in_pkg/src/decode_in_monitor_bfm.sv
+../tb/tests/decode_test_pkg/decode_test_pkg.sv
+../tb/testbench/hdl_top.sv
+../tb/testbench/hvl_top.sv
